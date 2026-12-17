@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Jimmy skills">
+  <defs><linearGradient id="border" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+  <rect x="8" y="8" width="984" height="344" rx="28" fill="#0b1220" stroke="url(#border)" stroke-width="3"/>
+  <text x="500" y="58" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="4" fill="#f8fafc">⚡ MY SKILLS ⚡</text>
+  <g font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">
+    <g><rect x="55" y="92" width="270" height="58" rx="29" fill="#164e63"/><text x="190" y="129" fill="#cffafe">🤖 AI Agents</text></g>
+    <g><rect x="365" y="92" width="270" height="58" rx="29" fill="#312e81"/><text x="500" y="129" fill="#e0e7ff">🧠 Automation</text></g>
+    <g><rect x="675" y="92" width="270" height="58" rx="29" fill="#500724"/><text x="810" y="129" fill="#fce7f3">🎬 Video &amp; Motion</text></g>
+    <g><rect x="55" y="176" width="270" height="58" rx="29" fill="#052e16"/><text x="190" y="213" fill="#dcfce7">💻 Full-Stack</text></g>
+    <g><rect x="365" y="176" width="270" height="58" rx="29" fill="#431407"/><text x="500" y="213" fill="#ffedd5">🎨 UI / UX</text></g>
+    <g><rect x="675" y="176" width="270" height="58" rx="29" fill="#172554"/><text x="810" y="213" fill="#dbeafe">☁️ Backend &amp; Cloud</text></g>
+    <g><rect x="55" y="260" width="270" height="58" rx="29" fill="#3b0764"/><text x="190" y="297" fill="#f3e8ff">🔐 Cybersecurity</text></g>
+    <g><rect x="365" y="260" width="270" height="58" rx="29" fill="#082f49"/><text x="500" y="297" fill="#e0f2fe">🌐 Browser &amp; Research</text></g>
+    <g><rect x="675" y="260" width="270" height="58" rx="29" fill="#422006"/><text x="810" y="297" fill="#fef3c7">🧩 MCP &amp; Tools</text></g>
+  </g>
+</svg>

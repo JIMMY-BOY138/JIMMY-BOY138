@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" preserveAspectRatio="none" role="img" aria-label="Animated water wave">
+  <defs>
+    <linearGradient id="water" x1="0" x2="1"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+    <path id="wavePath" d="M-200 55 Q-150 20 -100 55 T0 55 T100 55 T200 55 T300 55 T400 55 T500 55 T600 55 T700 55 T800 55 T900 55 T1000 55 T1100 55 T1200 55 V110 H-200 Z"/>
+  </defs>
+  <use href="#wavePath" fill="url(#water)" opacity=".45"><animateTransform attributeName="transform" type="translate" values="-100 8;0 8;-100 8" dur="5s" repeatCount="indefinite"/></use>
+  <use href="#wavePath" fill="url(#water)" opacity=".75"><animateTransform attributeName="transform" type="translate" values="0 0;-100 0;0 0" dur="3.6s" repeatCount="indefinite"/></use>
+  <g fill="#e0f2fe"><circle cx="150" cy="72" r="3"><animate attributeName="cy" values="82;58;82" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="520" cy="78" r="2.5"><animate attributeName="cy" values="88;62;88" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="850" cy="74" r="3"><animate attributeName="cy" values="84;60;84" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></circle></g>
+</svg>
